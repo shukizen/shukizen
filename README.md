@@ -12,14 +12,14 @@ Saya **Hatta Pramana Syahputra**, berdomisili di Yogyakarta. Saya membangun apli
 
 ## Proyek Pilihan
 
-| Proyek | Ringkasan | Teknologi |
-| :--- | :--- | :--- |
-| [**Company-Profile**](https://github.com/shukizen/Company-Profile) | Situs marketing, katalog layanan, dan panel admin **JCPWebSolutions** (PT Jogja Creative Production) dengan dukungan container Docker. | `Next.js 16` `TypeScript` `React 19` `Prisma` `Docker` |
-| [**KixEra-New**](https://github.com/shukizen/KixEra-New) ([Demo](https://kix-era-new.vercel.app)) | Platform POS dan manajemen operasional shoe laundry multi-role dengan grafik analitik, ekspor laporan PDF/Excel, serta pembayaran Midtrans Snap. | `CodeIgniter 3` `PHP` `Tailwind CSS` `Chart.js` `Midtrans` |
-| [**ClusteringProdukVirtual**](https://github.com/shukizen/ClusteringProdukVirtual) | Analisis segmentasi pelanggan produk virtual berbasis RFM dan K-Means Clustering (evaluasi Silhouette & Davies-Bouldin) dengan dashboard interaktif. | `Python` `Streamlit` `scikit-learn` `Plotly` `Pandas` |
-| [**pent-test-testing-implementasi-sistem**](https://github.com/shukizen/pent-test-testing-implementasi-sistem) | Lab praktik penetration testing (**VulnApp**) berbasis Laravel 13 untuk simulasi dan pembelajaran kerentanan OWASP Top 10. | `Laravel 13` `PHP` `Blade` `Vite` `OWASP` |
-| [**BPII-PROJECT**](https://github.com/shukizen/BPII-PROJECT) & [**REST_API_MENTAL_HEALTH**](https://github.com/shukizen/REST_API_MENTAL_HEALTH) | Aplikasi Android pendampingan kesehatan mental dan pencatatan kegiatan harian, terhubung dengan backend REST API PHP. | `Kotlin` `Android` `CodeIgniter` `REST API` `MySQL` |
-| [**KedaiSiapSalah**](https://github.com/shukizen/KedaiSiapSalah) | Aplikasi web pemesanan meja (*self-ordering*), checkout, riwayat pesanan, dan panel admin untuk pengelolaan menu, meja, serta analitik. | `HTML` `CSS` `JavaScript` |
+| Proyek | Ringkasan & Stack |
+| :--- | :--- |
+| [**JCPWebSolutions**](https://github.com/shukizen/Company-Profile)<br />`Company-Profile` | Situs company profile, katalog layanan, dan panel admin PT Jogja Creative Production dengan dukungan container Docker.<br />`Next.js 16` `TypeScript` `React 19` `Prisma` `Docker` |
+| [**KixEra POS**](https://github.com/shukizen/KixEra-New)<br />[Live Demo](https://kix-era-new.vercel.app) | Platform POS dan manajemen operasional shoe laundry multi-role dengan grafik analitik, ekspor laporan PDF/Excel, serta pembayaran Midtrans Snap.<br />`CodeIgniter 3` `PHP` `Tailwind CSS` `Chart.js` `Midtrans` |
+| [**Segmentasi Pelanggan**](https://github.com/shukizen/ClusteringProdukVirtual)<br />`ClusteringProdukVirtual` | Analisis segmentasi pelanggan produk virtual berbasis RFM dan K-Means Clustering (evaluasi Silhouette & Davies-Bouldin) dengan dashboard interaktif.<br />`Python` `Streamlit` `scikit-learn` `Plotly` `Pandas` |
+| [**VulnApp Pentest Lab**](https://github.com/shukizen/pent-test-testing-implementasi-sistem)<br />`OWASP Top 10` | Lab praktik penetration testing berbasis Laravel 13 untuk simulasi dan pembelajaran kerentanan OWASP Top 10.<br />`Laravel 13` `PHP` `Blade` `Vite` `OWASP` |
+| [**Mental Health App**](https://github.com/shukizen/BPII-PROJECT)<br />[Backend REST API](https://github.com/shukizen/REST_API_MENTAL_HEALTH) | Aplikasi Android pendampingan kesehatan mental dan pencatatan kegiatan harian, terhubung dengan backend REST API PHP.<br />`Kotlin` `Android` `CodeIgniter` `REST API` `MySQL` |
+| [**Kedai Siap Salah**](https://github.com/shukizen/KedaiSiapSalah)<br />`Self-Ordering Web` | Aplikasi web pemesanan meja (*self-ordering*), checkout, riwayat pesanan, dan panel admin pengelolaan menu, meja, serta analitik.<br />`HTML` `CSS` `JavaScript` |
 
 ---
 
