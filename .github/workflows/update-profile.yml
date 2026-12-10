@@ -1,0 +1,54 @@
+name: Update Profile Visuals
+
+on:
+  schedule:
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update-stats.mjs"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate live stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: shukizen
+        run: node scripts/update-stats.mjs
+
+      - name: Generate contribution snake SVGs
+        uses: platane/snk/svg-only@v3
+        with:
+          github_user_name: shukizen
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=#C85A3F&color_dots=#ebedf0,#f6d8cf,#eda995,#e07a5f,#b84b30
+            dist/snake-dark.svg?palette=github-dark&color_snake=#E07A5F&color_dots=#161b22,#3b2520,#6e392c,#b85840,#e07a5f
+
+      - name: Publish SVGs to output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan output
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          rm -rf assets scripts .github README.md .gitignore
+          mv dist/*.svg .
+          rmdir dist
+          git add *.svg
+          git commit -m "chore: update live profile SVGs"
+          git push origin output --force
