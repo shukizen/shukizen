@@ -5,10 +5,10 @@
 </picture>
 
 <p align="center">
-  <a href="#proyek-pilihan"><strong>Proyek Pilihan</strong></a> &nbsp;·&nbsp;
-  <a href="#aktivitas-dan-statistik"><strong>Aktivitas &amp; Statistik</strong></a> &nbsp;·&nbsp;
-  <a href="#eksplorasi-teknologi"><strong>Teknologi</strong></a> &nbsp;·&nbsp;
-  <a href="#terhubung"><strong>Kontak</strong></a>
+  <a href="https://github.com/shukizen?tab=repositories"><strong>Semua Repositori</strong></a> &nbsp;·&nbsp;
+  <a href="https://kix-era-new.vercel.app"><strong>Live Demo KixEra</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/httaps/"><strong>Instagram @httaps</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/shukizen/shukizen"><strong>Source Profil</strong></a>
 </p>
 
 Saya **Hatta Pramana Syahputra**, berdomisili di Yogyakarta. Saya membangun aplikasi web full-stack, sistem backend, dashboard analisis data, dan aplikasi Android menggunakan **Next.js, TypeScript, PHP (Laravel & CodeIgniter), Python, serta Kotlin**.
