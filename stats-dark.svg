@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img" aria-label="Ringkasan statistik GitHub shukizen">
+  <title>Statistik GitHub @shukizen</title>
+  <style>
+    @keyframes barGrow {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    .lang-bar {
+      transform-box: fill-box;
+      transform-origin: left;
+      animation: barGrow 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lang-bar { animation: none !important; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="242" rx="12" fill="#12171E" stroke="#28303B" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="32" y="34" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">AKTIVITAS LIVE · @shukizen</text>
+  <text x="868" y="34" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Diperbarui 12 Des 2026</text>
+
+  <!-- Left KPI Cards -->
+  
+  <rect x="32" y="52" width="134" height="68" rx="9" fill="#171E27" stroke="#2A3340" stroke-width="1"/>
+  <text x="46" y="73" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6">KONTRIBUSI (1 THN)</text>
+  <text x="46" y="106" fill="#E07A5F" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">152</text>
+  <rect x="176" y="52" width="134" height="68" rx="9" fill="#171E27" stroke="#2A3340" stroke-width="1"/>
+  <text x="190" y="73" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6">HARI AKTIF</text>
+  <text x="190" y="106" fill="#5FA885" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">33</text>
+  <rect x="320" y="52" width="134" height="68" rx="9" fill="#171E27" stroke="#2A3340" stroke-width="1"/>
+  <text x="334" y="73" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6">REPO PUBLIK</text>
+  <text x="334" y="106" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">12</text>
+
+  <!-- Recent Pushes -->
+  <text x="32" y="140" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.7">PEMBARUAN REPO TERBARU</text>
+  
+  <circle cx="40" cy="156" r="3" fill="#5FA885"/>
+  <text x="52" y="160" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Company-Profile</text>
+  <text x="454" y="160" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">10 Des 2026</text>
+  <circle cx="40" cy="180" r="3" fill="#8B949E"/>
+  <text x="52" y="184" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">ClusteringProdukVirtual</text>
+  <text x="454" y="184" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">14 Jul 2026</text>
+  <circle cx="40" cy="204" r="3" fill="#8B949E"/>
+  <text x="52" y="208" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">KedaiSiapSalah</text>
+  <text x="454" y="208" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">2 Jul 2026</text>
+
+  <!-- Vertical Divider -->
+  <line x1="478" y1="52" x2="478" y2="220" stroke="#252D38" stroke-width="1"/>
+
+  <!-- Right Language Breakdown -->
+  <text x="500" y="56" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.7">DISTRIBUSI BAHASA UTAMA (PER REPO)</text>
+  
+  <text x="500" y="74" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">PHP</text>
+  <text x="868" y="74" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">5 repo · 50%</text>
+  <rect x="500" y="81" width="368" height="7" rx="3.5" fill="#232B36"/>
+  <rect x="500" y="81" width="184" height="7" rx="3.5" fill="#E07A5F" class="lang-bar" style="animation-delay: 0.0s"/>
+  <text x="500" y="105" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">HTML</text>
+  <text x="868" y="105" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">2 repo · 20%</text>
+  <rect x="500" y="112" width="368" height="7" rx="3.5" fill="#232B36"/>
+  <rect x="500" y="112" width="74" height="7" rx="3.5" fill="#5FA885" class="lang-bar" style="animation-delay: 0.1s"/>
+  <text x="500" y="136" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Kotlin</text>
+  <text x="868" y="136" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">1 repo · 10%</text>
+  <rect x="500" y="143" width="368" height="7" rx="3.5" fill="#232B36"/>
+  <rect x="500" y="143" width="37" height="7" rx="3.5" fill="#60A5FA" class="lang-bar" style="animation-delay: 0.2s"/>
+  <text x="500" y="167" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Python / Jupyter</text>
+  <text x="868" y="167" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">1 repo · 10%</text>
+  <rect x="500" y="174" width="368" height="7" rx="3.5" fill="#232B36"/>
+  <rect x="500" y="174" width="37" height="7" rx="3.5" fill="#C084FC" class="lang-bar" style="animation-delay: 0.3s"/>
+  <text x="500" y="198" fill="#F0F6FC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">TypeScript</text>
+  <text x="868" y="198" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">1 repo · 10%</text>
+  <rect x="500" y="205" width="368" height="7" rx="3.5" fill="#232B36"/>
+  <rect x="500" y="205" width="37" height="7" rx="3.5" fill="#94A3B8" class="lang-bar" style="animation-delay: 0.4s"/>
+</svg>
